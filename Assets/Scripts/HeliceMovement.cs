@@ -26,7 +26,6 @@ public class HeliceMovement : MonoBehaviour
 
     void OnCollisionEnter (Collision col)
     {
-        Debug.Log("Collision con: " + col.gameObject.name);
         if (col.gameObject.CompareTag("Player"))
         {
             Destroy(col.gameObject);
